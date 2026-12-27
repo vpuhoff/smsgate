@@ -184,7 +184,7 @@ tenacity==9.1.2
     # via smsgate (pyproject.toml)
 tomli-w==1.2.0
     # via flit
-tornado==6.5.1
+tornado==6.6.1
     # via pytest-tornasync
 typing-extensions==4.14.0
     # via
