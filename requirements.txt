@@ -127,7 +127,7 @@ pydantic-settings==2.9.1
     #   mcp
 pygments==2.19.1
     # via pytest
-pytest==8.4.0
+pytest==9.0.3
     # via
     #   smsgate (pyproject.toml)
     #   pytest-asyncio
