@@ -146,7 +146,7 @@ python-dateutil==2.9.0.post0
     # via
     #   smsgate (pyproject.toml)
     #   pandas
-python-dotenv==1.1.0
+python-dotenv==1.2.2
     # via
     #   smsgate (pyproject.toml)
     #   pydantic-settings
