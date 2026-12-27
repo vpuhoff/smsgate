@@ -159,7 +159,7 @@ pyyaml==6.0.2
     # via uvicorn
 redis==6.2.0
     # via smsgate (pyproject.toml)
-requests==2.32.4
+requests==2.33.0
     # via
     #   smsgate (pyproject.toml)
     #   flit
