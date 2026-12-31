@@ -31,7 +31,7 @@ click==8.2.1
     # via uvicorn
 coverage==7.9.1
     # via pytest-cov
-diskcache==5.6.3
+diskcache==5.6.4
     # via smsgate (pyproject.toml)
 docutils==0.21.2
     # via flit
